@@ -1,5 +1,11 @@
+const { APP_NAME } = require("./config");
+
 function getHealthStatus() {
-  return { status: "ok", timestamp: new Date().toISOString() };
+  return {
+    service: APP_NAME,
+    status: "ok",
+    timestamp: new Date().toISOString(),
+  };
 }
 
 module.exports = { getHealthStatus };
